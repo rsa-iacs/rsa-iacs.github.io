@@ -176,3 +176,20 @@ section{padding:72px 0}.stats .big{font-size:76px}.strip li{font-size:21px}.cta{
 .clogo-big{display:block;width:96px;height:96px;object-fit:contain;margin:0 0 24px}
 
 .mag-cover{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border:1px solid var(--ink)}
+
+/* Activities: featured cards with collage covers */
+.acts{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-bottom:56px}
+.act{position:relative;display:flex;flex-direction:column;background:var(--sheet);border:1px solid var(--line);overflow:hidden;transition:border-color .2s,transform .2s}
+.act:hover{border-color:var(--ink);transform:translateY(-3px)}
+.act-cover{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:4px;aspect-ratio:4/3;background:var(--line)}
+.act-cover .s{position:relative;overflow:hidden;background:var(--sheet)}
+.act-cover .s:first-child{grid-row:span 2}
+.act-cover .s::before{content:"";position:absolute;inset:0;background:radial-gradient(circle,var(--c) 0 34%,transparent 37%) 0 0/12px 12px;opacity:.7}
+.act-cover .s img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.act .ar{position:absolute;top:14px;right:14px;z-index:2;background:var(--sheet);border:1px solid var(--line);padding:4px 10px;font-weight:700}
+.act-body{padding:22px 24px 26px}
+.act-body h3{font-weight:800;font-size:24px;line-height:1.15;letter-spacing:-.02em;margin:0 0 8px}
+.act-body p{margin:0;color:var(--mute);font-size:15px}
+.pill{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border:1px solid var(--ink);margin:0 0 16px}
+.paused .tile{opacity:.7}
+@media (max-width:900px){.acts{grid-template-columns:1fr}}
