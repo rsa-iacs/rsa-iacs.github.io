@@ -193,3 +193,14 @@ section{padding:72px 0}.stats .big{font-size:76px}.strip li{font-size:21px}.cta{
 .pill{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border:1px solid var(--ink);margin:0 0 16px}
 .paused .tile{opacity:.7}
 @media (max-width:900px){.acts{grid-template-columns:1fr}}
+
+/* Activity photos by year */
+.yr{margin:0 0 36px}
+.yr h3{font-size:20px;font-weight:800;margin:0 0 14px}
+.yr:not(:has(.pg a)){display:none}
+.yrs:has(.pg a) + .ph-note{display:none}
+/* Year galleries: large visible tiles, first photo featured */
+.yr .pg{grid-template-columns:repeat(auto-fill,minmax(240px,1fr));grid-auto-rows:240px;gap:16px}
+.yr .pg a{aspect-ratio:auto;height:100%}
+.yr .pg a:first-child{grid-column:span 2;grid-row:span 2}
+@media (max-width:600px){.yr .pg{grid-template-columns:1fr 1fr;grid-auto-rows:170px}.yr .pg a:first-child{grid-column:span 2;grid-row:span 1}}
